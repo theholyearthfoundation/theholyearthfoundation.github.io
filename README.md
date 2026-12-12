@@ -115,3 +115,8 @@ Kenney,
 READMEs already say about the work, so it's guaranteed to have gaps — you're the one who actually
 knows this teaching, this lineage, and the foundation — whenever you're ready, I am eager to
 help you continue building.</em>
+
+<p align="center">
+  <img alt="The Holy Earth Foundation on GitHub as a constellation: twenty-two small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/theholyearthfoundation/.github/main/profile/assets/banner-constellation.svg" width="100%">
+</p>
+<p align="center"><sub>One star for each repository.</sub></p>
