@@ -8,6 +8,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theholyearthfoundation/.github/main/profile/assets/banner-dark.svg">
   <img alt="The Holy Earth Foundation. Plants &amp; Miracles: the foundation's golden heart within a breathing Golden Halo, its four rays ending in compass points lettered N, E, S and W, in a forest before dawn, framed by the Vine of the Soul, a twin-stranded liana of sky and gold that grows around the edge and lives: it sways, blossoms, curls its tendrils and carries light up from its root. I am one Self, united with my Creator." src="https://raw.githubusercontent.com/theholyearthfoundation/.github/main/profile/assets/banner-light.svg" width="100%">
 </picture>
+<p align="center"><sub><a href="https://theholyearthfoundation.github.io/replay/">Play it again</a> · the vine also grows again by itself every three minutes</sub></p>
 
 # The Holy Earth Foundation
 
@@ -119,4 +120,4 @@ help you continue building.</em>
 <p align="center">
   <img alt="The Holy Earth Foundation on GitHub as a constellation: twenty-two small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/theholyearthfoundation/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>One star for each repository.</sub></p>
+<p align="center"><sub>One star for each repository. <a href="https://theholyearthfoundation.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
