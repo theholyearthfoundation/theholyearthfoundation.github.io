@@ -51,7 +51,85 @@ window.REMEMBERS = {
     },
     {
       title: "Other pages at this address",
-      lead: "The reading room, the procedures and the legal pages at this address keep nothing. The retreats' pages and David Amaringo's pages are their own sites: they keep their own look and welcome in this same storage, under their own names. Those are not on this list yet, and the button here does not clear them."
+      lead: "The reading room, the procedures and the legal pages at this address keep nothing."
+    },
+    {
+      title: "The retreats' pages",
+      lead: "The retreats' site is its own site, with its own cookie and its own answer. Where its pages are served at this address, what they keep sits in this same storage, under these names. The button here clears them too.",
+      items: [
+        {
+          key: "iamoneself-arrival",
+          shown: false,
+          name: "The retreats' arrival",
+          text: "The language, the path and the trail chosen there, and that its arrival has been seen."
+        },
+        {
+          key: "iamoneself-theme",
+          shown: false,
+          name: "The retreats' light",
+          text: "Light or dark, as chosen there."
+        },
+        {
+          key: "iamoneself-prism",
+          shown: false,
+          name: "The retreats' vision",
+          text: "Whether the vision was stepped into there."
+        },
+        {
+          key: "iamoneself-lineage",
+          shown: false,
+          name: "The retreats' note",
+          text: "That the note on which copy it is has been read there."
+        },
+        {
+          key: "iamoneself-remember",
+          shown: false,
+          name: "The retreats' answer",
+          text: "Kept only if you ask the retreats' pages not to remember."
+        }
+      ]
+    },
+    {
+      title: "David Amaringo's pages",
+      lead: "David Amaringo's site is its own site, with its own cookie and its own answer. Where its pages are served at this address, what they keep sits in this same storage, under these names. The button here clears them too.",
+      items: [
+        {
+          key: "david-amaringo-arrival",
+          shown: false,
+          name: "David Amaringo's arrival",
+          text: "The language chosen there, and that its arrival has been seen."
+        },
+        {
+          key: "david-amaringo-daylight",
+          shown: false,
+          name: "Daylight there",
+          text: "Whether the daylight look was chosen there."
+        },
+        {
+          key: "david-amaringo-enchant",
+          shown: false,
+          name: "Enchant there",
+          text: "Whether Enchant was turned on there."
+        },
+        {
+          key: "david-amaringo-enchant-trail",
+          shown: false,
+          name: "The trail there",
+          text: "Which trail follows the pointer in Enchant there."
+        },
+        {
+          key: "david-amaringo-lineage",
+          shown: false,
+          name: "David Amaringo's note",
+          text: "That the note on which copy it is has been read there."
+        },
+        {
+          key: "david-amaringo-remember",
+          shown: false,
+          name: "David Amaringo's answer",
+          text: "Kept only if you ask David Amaringo's pages not to remember."
+        }
+      ]
     }
   ],
   writers: {
@@ -128,7 +206,9 @@ window.REMEMBERS = {
       },
       beside: [
         { title: "Compartido con el registro de cambios", lead: "El registro de cambios de esta dirección usa el mismo kit de bienvenida, así que sus páginas también guardan lo de arriba, y siguen la misma respuesta. Su bienvenida y la de este sitio se guardan por separado: ver una nunca oculta la otra." },
-        { title: "Otras páginas de esta dirección", lead: "La sala de lectura, los procedimientos y las páginas legales de esta dirección no guardan nada. Las páginas de los retiros y las de David Amaringo son sitios propios: guardan su propio aspecto y su bienvenida en este mismo almacenamiento, con sus propios nombres. Todavía no están en esta lista, y el botón de aquí no los borra." }
+        { title: "Otras páginas de esta dirección", lead: "La sala de lectura, los procedimientos y las páginas legales de esta dirección no guardan nada." },
+        { title: "Las páginas de los retiros", lead: "El sitio de los retiros es un sitio propio, con su propia galleta y su propia respuesta. Donde sus páginas se sirven en esta dirección, lo que guardan está en este mismo almacenamiento, con estos nombres. El botón de aquí también los borra.", items: [{ key: "iamoneself-arrival", shown: false, name: "La llegada de los retiros", text: "El idioma, el camino y la estela elegidos allí, y que ya se vio su llegada." }, { key: "iamoneself-theme", shown: false, name: "La luz de los retiros", text: "Claro u oscuro, como se eligió allí." }, { key: "iamoneself-prism", shown: false, name: "La visión de los retiros", text: "Si allí se entró en la visión." }, { key: "iamoneself-lineage", shown: false, name: "La nota de los retiros", text: "Que allí ya se leyó la nota sobre qué copia es." }, { key: "iamoneself-remember", shown: false, name: "La respuesta de los retiros", text: "Se guarda solo si pides a las páginas de los retiros que no recuerden." }] },
+        { title: "Las páginas de David Amaringo", lead: "El sitio de David Amaringo es un sitio propio, con su propia galleta y su propia respuesta. Donde sus páginas se sirven en esta dirección, lo que guardan está en este mismo almacenamiento, con estos nombres. El botón de aquí también los borra.", items: [{ key: "david-amaringo-arrival", shown: false, name: "La llegada de David Amaringo", text: "El idioma elegido allí, y que ya se vio su llegada." }, { key: "david-amaringo-daylight", shown: false, name: "La luz de día allí", text: "Si allí se eligió el aspecto de luz de día." }, { key: "david-amaringo-enchant", shown: false, name: "Encanto allí", text: "Si allí se activó Encanto." }, { key: "david-amaringo-enchant-trail", shown: false, name: "La estela allí", text: "Qué estela sigue al puntero en Encanto allí." }, { key: "david-amaringo-lineage", shown: false, name: "La nota de David Amaringo", text: "Que allí ya se leyó la nota sobre qué copia es." }, { key: "david-amaringo-remember", shown: false, name: "La respuesta de David Amaringo", text: "Se guarda solo si pides a las páginas de David Amaringo que no recuerden." }] }
       ]
     }
   }
