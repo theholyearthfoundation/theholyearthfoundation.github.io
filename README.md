@@ -121,3 +121,5 @@ help you continue building.</em>
   <img alt="The Holy Earth Foundation on GitHub as a constellation: twenty-two small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/theholyearthfoundation/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
 <p align="center"><sub>One star for each repository. <a href="https://theholyearthfoundation.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
+
+<p align="center"><sub><a href="https://github.com/theholyearthfoundation/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
