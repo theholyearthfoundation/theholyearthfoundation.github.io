@@ -307,7 +307,10 @@
 
     // ── kit 1.2: the donate page (/donate/) ────────────────────────────────────────────────────
     // Only real giving paths. The one that exists is David's own Support David page; its options
-    // still say "coming soon" there, and this says so. No wallet address, ever.
+    // still say "coming soon" there, and this says so. No wallet address, ever. Read 2026-12-24: David's
+    // page, retreats.iamoneself.com/give/ (it sends people here, and holds the foundation's sentence
+    // quoted below) and iamoneself.com. The Patreon link at the foot of iamoneself.com opens a member's
+    // profile, not a page that takes gifts, so it isn't listed.
     // Give with crypto (kit v1.3, arrival/give/give.js): one Connect button in the donate page's crypto
     // slot. The Reown project (a public client ID, shared by the fleet's portals for now) must list
     // https://theholyearthfoundation.github.io in its allowlist at dashboard.reown.com; until it does, the page
@@ -333,14 +336,21 @@
         {
           label: "Giving to the foundation",
           icon: "hand-heart",
-          placeholder: "The foundation doesn't take gifts of its own yet. When it does, the way to give will be here.",
+          placeholder: "No way to give is published yet. When the foundation names one, it goes here.",
           note: "A way to support the foundation's work as a whole: the teaching, the retreats and these pages.",
         },
       ],
+      // The window every "Donate" link at the foot of a page opens (give-window/give-window.js). It shows
+      // the ways in `give` above and the note below; these are only its own few words.
+      window: {
+        eyebrow: "Donate",
+        title: "Ways to give",
+        more: "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.",
+        page: "Open the giving page",
+      },
       disclaimer: {
-        placeholder: true,
         title: "About giving",
-        text: "The foundation's own words about gifts belong here (what they support, and how they're handled). This is left as a placeholder until the foundation writes them. This GitHub page never takes payments or sees payment details.",
+        text: "In the foundation's own words, on the <a href=\"https://retreats.iamoneself.com/give/\">retreats site's giving page</a>, read on December 24, 2026: “Every gift helps the foundation share this teaching and keep the retreats within reach for those who need them.” This GitHub page takes no payment, holds nothing and never sees payment details.",
       },
       ledger: {
         src: ROOT + "/donate/contributors.json",
@@ -581,10 +591,13 @@
         "Open Support David": "Abrir Apoya a David",
         "David A's family is facing financial hardship, and his site has a page for supporting him and his teaching directly. Its ways to give, conventional and crypto, are still marked “coming soon” there.": "La familia de David A atraviesa dificultades económicas, y su sitio tiene una página para apoyarlo a él y a su enseñanza directamente. Sus formas de dar, convencionales y cripto, todavía aparecen ahí como “próximamente”.",
         "Giving to the foundation": "Dar a la fundación",
-        "The foundation doesn't take gifts of its own yet. When it does, the way to give will be here.": "La fundación todavía no recibe donaciones propias. Cuando lo haga, la forma de dar estará aquí.",
+        "No way to give is published yet. When the foundation names one, it goes here.": "Todavía no hay publicada ninguna forma de dar. Cuando la fundación indique una, irá aquí.",
         "A way to support the foundation's work as a whole: the teaching, the retreats and these pages.": "Una forma de apoyar el trabajo de la fundación en su conjunto: la enseñanza, los retiros y estas páginas.",
         "About giving": "Sobre dar",
-        "The foundation's own words about gifts belong here (what they support, and how they're handled). This is left as a placeholder until the foundation writes them. This GitHub page never takes payments or sees payment details.": "Aquí van las propias palabras de la fundación sobre las donaciones (qué apoyan y cómo se manejan). Queda como espacio por completar hasta que la fundación las escriba. Esta página de GitHub nunca recibe pagos ni ve datos de pago.",
+        "Ways to give": "Formas de dar",
+        "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.": "Los recibos e impuestos, los agradecimientos por nombre y una vista previa de cómo dar con cripto están en la página de donaciones.",
+        "Open the giving page": "Abrir la página de donaciones",
+        "In the foundation's own words, on the <a href=\"https://retreats.iamoneself.com/give/\">retreats site's giving page</a>, read on December 24, 2026: “Every gift helps the foundation share this teaching and keep the retreats within reach for those who need them.” This GitHub page takes no payment, holds nothing and never sees payment details.": "En palabras de la propia fundación, en la <a href=\"https://retreats.iamoneself.com/give/\">página de donaciones del sitio de retiros</a>, leída el 24 de diciembre de 2026 (en inglés): “Every gift helps the foundation share this teaching and keep the retreats within reach for those who need them.” Esta página de GitHub no recibe pagos, no guarda nada y nunca ve datos de pago.",
         "Contribution ledger": "Registro de contribuciones",
         "People and groups who have given time, skills or gifts to the foundation's work, and agreed to be thanked by name here.": "Personas y grupos que han dado tiempo, habilidades o regalos al trabajo de la fundación, y que aceptaron ser agradecidos por nombre aquí.",
         "Giving from a crypto wallet is planned for this page: one button for browser wallets, phone wallets and email sign-in. It isn't open yet.": "Dar desde una billetera cripto está planeado para esta página: un solo botón para billeteras del navegador, billeteras del teléfono e inicio de sesión con correo. Todavía no está abierto.",
