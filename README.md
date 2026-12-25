@@ -17,6 +17,8 @@
 [![Home](https://img.shields.io/badge/🌐_Home-iamoneself.com-purple?style=flat)](https://www.iamoneself.com)
 [![Retreats](https://img.shields.io/badge/🌐_Retreat%20Portal-retreats.iamoneself.com-8A5A2B?style=flat)](https://retreats.iamoneself.com)
 [![GitHub Portal](https://img.shields.io/badge/GitHub-theholyearthfoundation.github.io-181717?style=flat&logo=github&logoColor=white)](https://theholyearthfoundation.github.io)
+[![AstroLog: changelog and library](https://img.shields.io/badge/AstroLog-changelog_%26_library-b45309?style=flat)](https://theholyearthfoundation.github.io/changelog-astro-public/)
+[![Reading room, for visitors](https://img.shields.io/badge/Reading_room-for_visitors-6b4f1d?style=flat)](https://theholyearthfoundation.github.io/reading-room-public/)
 &nbsp;
 [![Status](https://img.shields.io/badge/Status-%F0%9F%94%A7%20In%20Development-orange?style=flat)](https://github.com/theholyearthfoundation)
 <br>
